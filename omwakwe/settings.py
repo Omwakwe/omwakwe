@@ -23,7 +23,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SECRET_KEY = '1_@)00@firuna+88%bk^1_d&&ebhm3x7zb%=a4vbtilg2+787f'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = ['127.0.0.1', 'localhost',
                  'omwakwe.com', 'www.omwakwe.com', '45.79.210.178']
