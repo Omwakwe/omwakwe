@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="112" viewBox="0 0 960 112" role="img" aria-labelledby="title desc">
+  <title id="title">Let's build something useful.</title>
+  <desc id="desc">Contact Starford Omwakwe at starfordomwakwe@gmail.com.</desc>
+  <rect x="1" y="1" width="958" height="110" rx="10" fill="#0c141f" stroke="#2a394b"/>
+  <rect x="1" y="28" width="3" height="56" fill="#65e0cc"/>
+  <text x="28" y="45" fill="#f1f5f9" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Let's build something useful.</text>
+  <text x="28" y="77" fill="#a9bbcd" font-family="Consolas, 'Courier New', monospace" font-size="15">starfordomwakwe@gmail.com</text>
+  <circle cx="900" cy="56" r="24" fill="#152c32" stroke="#315a5a"/>
+  <path d="M890 56H909M902 49L909 56L902 63" fill="none" stroke="#65e0cc" stroke-width="2"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="198" viewBox="0 0 960 198" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering focus</title>
+  <desc id="desc">Accessible interfaces. Reliable systems with observability and monitoring. Training and mentoring developers.</desc>
+  <rect x="1" y="1" width="958" height="196" rx="10" fill="#0c141f" stroke="#2a394b"/>
+  <path d="M320 24V174M640 24V174" stroke="#2a394b"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#65e0cc">
+    <text x="27" y="34">01 / BUILD</text>
+    <text x="347" y="34">02 / OBSERVE</text>
+    <text x="667" y="34">03 / MENTOR</text>
+  </g>
+  <g fill="none" stroke="#65e0cc" stroke-width="1.5">
+    <rect x="27" y="52" width="32" height="25" rx="3"/>
+    <path d="M27 60H59M36 56H38M41 56H43M39 66L35 69L39 72M47 66L51 69L47 72"/>
+    <path d="M353 75H373C384 75 385 61 375 59C372 47 354 49 354 61C344 60 343 75 353 75Z"/>
+    <path d="M669 77H698M673 73V64H678V73M683 73V56H688V73M693 73V49H698V73"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g font-size="22" font-weight="700" fill="#f1f5f9">
+      <text x="27" y="112">Accessible interfaces</text>
+      <text x="347" y="112">Reliable systems</text>
+      <text x="667" y="112">Mentoring developers</text>
+    </g>
+    <g font-size="15" fill="#a9bbcd">
+      <text x="27" y="143">Thoughtful product experiences.</text>
+      <text x="27" y="167">Built to work for everyone.</text>
+      <text x="347" y="143">Observability and monitoring.</text>
+      <text x="347" y="167">Care beyond the release.</text>
+      <text x="667" y="143">100+ students trained</text>
+      <text x="667" y="167">and mentored at Moringa School.</text>
+    </g>
+  </g>
+</svg>

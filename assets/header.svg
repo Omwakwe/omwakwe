@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Starford Omwakwe</title>
+  <desc id="desc">Full-stack Engineer, Mentor, and Product Builder in Nairobi, Kenya. Build useful software. Ship reliable systems.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#243244" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#142333"/>
+      <stop offset="1" stop-color="#0c141f"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" rx="12" fill="#0c141f"/>
+  <rect x="1" y="1" width="958" height="358" rx="11" fill="none" stroke="#2a394b"/>
+  <path d="M640 1H948Q959 1 959 12V348Q959 359 948 359H640Z" fill="url(#panel)"/>
+  <path d="M640 1H948Q959 1 959 12V348Q959 359 948 359H640Z" fill="url(#grid)"/>
+  <rect x="32" y="31" width="8" height="8" fill="#65e0cc"/>
+  <text x="51" y="40" fill="#65e0cc" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2">ENGINEERING PROFILE / 01</text>
+  <text x="32" y="117" fill="#f1f5f9" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="62" letter-spacing="-2">STARFORD</text>
+  <text x="32" y="180" fill="#f1f5f9" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="62" letter-spacing="-2">OMWAKWE<tspan fill="#65e0cc">.</tspan></text>
+  <text x="35" y="215" fill="#becbdb" font-family="Arial, Helvetica, sans-serif" font-size="19">Full-stack Engineer / Mentor / Product Builder</text>
+  <path d="M35 240H91" stroke="#65e0cc" stroke-width="3"/>
+  <text x="35" y="272" fill="#f1f5f9" font-family="Arial, Helvetica, sans-serif" font-size="19">Build useful software. Ship reliable systems.</text>
+  <path d="M32 300H928" stroke="#2a394b"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1">
+    <text x="35" y="331" fill="#94a8bd">NAIROBI, KENYA</text>
+    <text x="928" y="331" text-anchor="end" fill="#65e0cc">PYTHON / WEB / CLOUD</text>
+  </g>
+  <g fill="none" stroke="#395164">
+    <circle cx="792" cy="154" r="104" stroke-dasharray="3 8"/>
+    <circle cx="792" cy="154" r="77"/>
+    <path d="M792 38V64M792 244V270M676 154H702M882 154H908"/>
+  </g>
+  <path d="M756 111L713 154L756 197M828 111L871 154L828 197" fill="none" stroke="#65e0cc" stroke-width="6" stroke-linecap="square"/>
+  <path d="M807 108L777 200" fill="none" stroke="#f0b56e" stroke-width="6"/>
+  <g fill="#65e0cc">
+    <circle cx="792" cy="77" r="4"/>
+    <circle cx="869" cy="154" r="4"/>
+    <circle cx="715" cy="154" r="4"/>
+  </g>
+  <rect x="708" y="255" width="168" height="25" rx="4" fill="#0c141f" stroke="#395164"/>
+  <text x="792" y="272" text-anchor="middle" fill="#b7c7d7" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.5">CODE → CLOUD</text>
+</svg>
